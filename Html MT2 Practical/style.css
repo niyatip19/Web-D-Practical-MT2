@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana,sans-serif;
+  background: #f2f5fa;
+  padding: 16px;
+}
+
+.container {
+  max-width: 932px;
+  margin: auto;
+  background: #fff;
+  border: 4px solid #1f4a75;
+  border-radius: 18px;
+}
+
+header {
+  background: #0b2c56;
+  color: #fff;
+  padding: 17px 24px;
+  border-radius: 13px;
+}
+
+.intro {
+  padding: 12px 26px;
+  color: #3d4f66;
+}
+
+.faculty {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  padding-bottom: 36px;
+}
+
+.card {
+  width: 207px;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 13px;
+  background: #f7faff;
+  border: 2px solid #bdd4ea;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px #0001;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px #0003;
+}
+
+.photo {
+  width: 104px;
+  height: 104px;
+  margin: 0 auto 40px;
+}
+
+h2 {
+  font-size: 14px;
+  color: #0b2c56;
+  margin-top: 22px;
+}
+
+p {
+  font-size: 12px;
+  margin-top: 11px;
+}
+
+.designation {
+  padding-left: 6px;
+}
+
+.department {
+  padding-left: 52px;
+}
+
+.email {
+  padding-left: 12px;
+  font-size: 10px;
+  color: #6b7789;
+}
+
+.intro {
+  font-size: 15px;
+  margin: 0;
+}
+
+button {
+  align-self: center;
+  margin-top: 17px;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 6px;
+  background: #1976d2;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b5aa8;
+}
